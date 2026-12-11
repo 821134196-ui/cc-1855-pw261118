@@ -1,0 +1,9 @@
+name = "TwoLaneMerger"
+defaultTargets = ["TwoLaneMerger"]
+
+[[lean_lib]]
+name = "TwoLaneMerger"
+
+[[lean_exe]]
+name = "checks"
+root = "TwoLaneMerger.Checks"
